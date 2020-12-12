@@ -1,1 +1,1 @@
-Welcome to the ICTPM-Lab wiki!
+SRS of Dynamic blogging Website
